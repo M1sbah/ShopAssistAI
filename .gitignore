@@ -1,0 +1,16 @@
+
+
+# Ignore vscode AI rules
+.github/instructions/codacy.instructions.md
+
+# Python cache and local environment files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.env.*
+*.env
+*.key
+OpenAI_API_Key.txt
+*.log
