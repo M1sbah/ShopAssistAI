@@ -14,3 +14,8 @@ __pycache__/
 *.key
 OpenAI_API_Key.txt
 *.log
+
+# Local notebooks and reports
+*.ipynb
+*.pdf
+*.docx
